@@ -14,9 +14,9 @@ fully deterministic: the same line every run.
 import os
 
 REVIEW = (
-    "4/5 stars \u2014 Replies 'ok', vanishes for six hours, then texts "
+    "5/5 stars \u2014 Replies 'ok', vanishes for six hours, then texts "
     "'go' at 3 a.m. \u2014 and that one word has somehow paid my "
-    "electricity bill twice."
+    "rent twice."
 )
 
 
